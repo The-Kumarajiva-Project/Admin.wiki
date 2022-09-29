@@ -1,1 +1,1 @@
-How to create a TM!
+Here's how to create a TM:
