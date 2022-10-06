@@ -1,38 +1,39 @@
-# Requests and Project Workflow
+# PechaJobs Workflow
 
 ## Roles
-- The **assigner** requests the job.
-- The **project lead** implements the job.
-- The **teammates** help the project lead do the job.
+- The **Assigner** orders and pays for the job.
+- The **Job Owner** oversees the job for the Client.
+- The **Team Lead** plans and does the job.
+- The Team Lead's **Teammates** help the Team Lead do the job.
 
 ## Workflow
 
 ### 1. Create a request for job (RFJ)
-The assigner writes an RFJ that details the job that is needed.
+The Job Owner writes an RFJ that details the job that the Client asks for.
 
 ### 2. Create a request for comments (RFC)
-The project lead writes an RFC to show that they understand the work and have a plan that will lead to success.
+The Team Lead writes an RFC to show that they understand the work and have a plan that will lead to success.
 
 ### 3. Approve the RFC
-The assigner reviews the RFC and meets with the project lead to go over it. Once the assigner is satisfied with the project lead's plan, the assigner signs off on the RFC.
+The Job Owner reviews the RFC and meets with the Team Lead to go over it. Once the Job Owner is satisfied with the Team Lead's plan, the Job Owner signs off on the RFC.
 
-### 4. Create a Github repository
-The project lead creates a job repository and updates its readme file.
+### 4. Create a repository
+The Team Lead creates a job repository, updates its readme file, and transfers the RFC to the new repo.
 
-### 5. Create a Github project
-The project lead creates a Github project for the job and adapts the columns in the project board to the key phases of the work plan.
+### 5. Create a Github project and milestones
+The Team Lead creates a Github project for the job. Then they create milestones based on the key phases of the RFC's detailed plan.
 
-### 6. Create issues
-The project lead converts each item in the RFC work plan into an issue and assigns it to both the job's repository and its Github project.
+### 6. Convert work plan items into issues
+The Team Lead converts each item in the RFC work plan into an issue and assigns it to both the job's repository and project.
 
-### 7. Assign issues
-The project lead assigns each issue to themselves or their teammates if working as a team.
+### 7. Assign issues to the team
+The Team Lead assigns each issue to themselves or their Teammates if working as a team.
 
-### 8. Assign milestones
-The assigner and project lead assign relevant issues to Github milestones according to the OKRs or KPIs of the project or organization.
+### 8. Assign milestones to issues
+The Team Lead assigns issues to milestones.
 
 ### 9. Do the work and create pull requests
-The project lead and their teammate, if any, do the work and add commits to one pull request per issue/task.
+The Team Lead and their teammates do the work and add commits. When they are done, they make one pull request per issue/task.
 
 ### 10. Merge requests
-The assigner reviews each pull request, asks for changes if needed, and  signs off on the work by merging the PR. After merging the PR, the assigner moves the issue to the completed section of the project board.
+The Job Owner reviews each pull request, asks for changes if needed, and signs off on the work by merging the PR. After merging the PR, the Job Owner moves the issue to the completed section of the project board.
